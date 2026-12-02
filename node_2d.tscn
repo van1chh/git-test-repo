@@ -9,3 +9,15 @@
 [node name="Sprite2D" type="Sprite2D" parent="CharacterBody2D" unique_id=2117422624]
 position = Vector2(350, 287)
 texture = ExtResource("1_wtcfe")
+
+[node name="Sprite2D2" type="Sprite2D" parent="CharacterBody2D" unique_id=128125827]
+position = Vector2(93, 476)
+texture = ExtResource("1_wtcfe")
+
+[node name="Sprite2D3" type="Sprite2D" parent="CharacterBody2D" unique_id=586418567]
+position = Vector2(598, 508)
+texture = ExtResource("1_wtcfe")
+
+[node name="Sprite2D4" type="Sprite2D" parent="CharacterBody2D" unique_id=2049628103]
+position = Vector2(749, 250)
+texture = ExtResource("1_wtcfe")
